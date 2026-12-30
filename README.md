@@ -14,7 +14,19 @@ These projects were completed as part of my coursework and helped me practice:
 - Testing and debugging
 - Turning written requirements into working software
 
-## Projects
+## Project index
+
+| Assignment | Source | Focus |
+|---|---|---|
+| PA 1 | [PA-1.py](PA-1.py) | Branching and choice-based logic |
+| PA 2 | [PA-2.py](PA-2.py) | Game state and rounds |
+| PA 3 | [PA-3.py](PA-3.py) | Menus and formatting |
+| Lab 7 | [lab_7.py](lab_7.py) | Input validation and balance simulation |
+| Lab 8 | [lab_8.py](lab_8.py) | Dice simulation |
+
+Run individual assignments from this folder using Python 3, e.g. `python PA-1.py`. These are archived coursework examples, not production applications. Review course collaboration and academic-integrity requirements before reusing them.
+
+## Project descriptions
 
 ### PA 1 — Business Adventure Game
 A choice-based program where user decisions affect the direction and outcome of the story, including whether the business succeeds or fails.
@@ -38,3 +50,8 @@ This repository represents an earlier stage of my engineering and software-devel
 ## Current direction
 
 My main technical focus is computer and electrical engineering, especially embedded systems, electronics, and hardware/software integration.
+
+
+## Portfolio navigation
+
+Continue to [Embedded Learning](https://github.com/crashcreeper99/Embedded-learning) for hands-on firmware, [Engineering Systems Lab](https://github.com/crashcreeper99/Engineering-Systems-Lab-) for integrated engineering plans, or [Joyratech Innovation Lab](https://github.com/crashcreeper99/joyratech-innovation-lab-) for current invention work.
